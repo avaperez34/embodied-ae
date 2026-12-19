@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Analytics opt-out — Embodied.ae</title></head>
+<body style="font-family:system-ui,sans-serif;max-width:560px;margin:48px auto;padding:0 20px;line-height:1.6">
+<h1>Analytics opt-out</h1><p id="s">Updating preference…</p>
+<script>
+try{
+  var q = new URLSearchParams(location.search).get('off');
+  if (q === '0') { localStorage.removeItem('infinitle_notrack'); document.getElementById('s').textContent = 'Tracking re-enabled on Embodied.ae.'; }
+  else { localStorage.setItem('infinitle_notrack', '1'); document.getElementById('s').textContent = 'Analytics disabled on this browser for Embodied.ae.'; }
+}catch(e){ document.getElementById('s').textContent = 'Could not update localStorage.'; }
+</script></body></html>
